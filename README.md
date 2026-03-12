@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there! I'm Charitha Goriparthi 👋
 
-<!--
-**Charithasri20/Charithasri20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- 🎓 B.Tech Graduate in Artificial Intelligence and Machine Learning
+- 📍 Hyderabad, India
+- 💼 Actively seeking ML and AI Internships
+- 🌱 Currently learning Advanced Python, SQL and Deep Learning
+- 🎯 Goal: Machine Learning Engineer
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- Machine Learning
+- SQL
+- Jupyter Notebook
+- Data Analysis
+- AI Algorithms
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- 6 ML and AI projects built during B.Tech AIML program
+- All projects available in my repositories below
+
+## Connect with me
+- LinkedIn: your linkedin profile link here
+- Email: your email here
+
+## Currently Learning
+- Advanced Python
+- SQL for Data Analysis
+- Deep Learning
+- German Language A1
