@@ -2,9 +2,9 @@
 
 ## About Me
 - 🎓 B.Tech Graduate in Artificial Intelligence and Machine Learning
-- 📍 Hyderabad, India
-- 💼 Actively seeking ML and AI Internships
-- 🌱 Currently learning Advanced Python, SQL and Deep Learning
+- 📍 Vijayawada, India
+- 💼 Actively seeking AIML and data analyst job roles
+- 🌱 Currently learning Advanced Python, SQL , Machine Learning , Data Analyst
 - 🎯 Goal: Machine Learning Engineer
 
 ## Skills
@@ -26,5 +26,5 @@
 ## Currently Learning
 - Advanced Python
 - SQL for Data Analysis
-- Deep Learning
+- Machine Learning
 - German Language A1
